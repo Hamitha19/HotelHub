@@ -1,0 +1,2 @@
+/* App.css - keep minimal, main styles in index.css */
+.app { display: flex; flex-direction: column; min-height: 100vh; }
